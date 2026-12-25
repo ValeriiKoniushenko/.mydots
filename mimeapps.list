@@ -17,6 +17,11 @@ application/xhtml+xml=zen.desktop
 application/x-extension-xhtml=zen.desktop
 application/x-extension-xht=zen.desktop
 text/x-c++src=code.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/bitwarden=bitwarden.desktop
+x-scheme-handler/adskidmgr=adskidmgr-opener.desktop
+text/markdown=zen.desktop
+x-scheme-handler/discord-1296840202995896363=discord-1296840202995896363.desktop
 
 [Added Associations]
 application/x-shellscript=org.gnome.TextEditor.desktop;
@@ -31,3 +36,4 @@ application/xhtml+xml=zen.desktop;
 application/x-extension-xhtml=zen.desktop;
 application/x-extension-xht=zen.desktop;
 text/x-c++src=code.desktop;
+text/markdown=zen.desktop;
