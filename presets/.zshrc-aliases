@@ -72,6 +72,7 @@ if [[ -d ~/.shared-config ]]; then
 fi
 
 alias cdls="cd ~/workspace/Nexium"
+alias cdlsd="cd ~/workspace/Nexium/game-examples/dino-game"
 alias cdd="cd ~/Downloads"
 alias h="history | less"
 
